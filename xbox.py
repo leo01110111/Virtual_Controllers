@@ -5,7 +5,10 @@ from pynput import keyboard
 
 # Create virtual Xbox controller
 gamepad = vg.VX360Gamepad()
-print("Virtual Xbox controller ready!")
+print("Left stick: W A S D\nRight stick: I J K L\nTriggers: Q = L2, E = R2" \
+    "\nButtons: U = A, O = B, H = X, Y = Y\nBumpers: Z = L1, X = R1\nD-Pad: Arrow keys\n" \
+        "Enter = START, Backspace = BACK, G = GUIDE")
+print("Virtual Xbox controller ready! Type away!    ")
 
 # Controller state
 controller_state = {

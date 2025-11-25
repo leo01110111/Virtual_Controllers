@@ -1,4 +1,7 @@
 ==xbox.py==
+Dependencies:
+- pynput
+- vgamepad
 
 Features
 
